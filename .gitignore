@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# AWS / Secrets
+.env
+*.json
+
+# OS files
+.DS_Store
