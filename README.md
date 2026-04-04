@@ -71,19 +71,7 @@ The pipeline consists of the following components:
 ![Architecture Diagram](Architecture/ETL_Pipeline.png)  
 *Figure: End-to-End AWS E-Commerce Data Pipeline*
 
----
 
-## Directory Structure
-
-E-Commerce Data Engineering Pipeline - AWS/
-│
-├── Resources/
-│ ├── ETL_Scripts/ # Python scripts for data ingestion and transformation
-│ ├── Lambda_Function/ # AWS Lambda function code for triggers and automation
-└── Architecture/ # Architecture diagram and documentation
-│
-├── README.md # Project overview and instructions
-└── .gitignore # Git ignore configuration
 
 
 ---
@@ -92,4 +80,3 @@ E-Commerce Data Engineering Pipeline - AWS/
 This pipeline provides a **fully automated, scalable, and maintainable data engineering solution** for e-commerce platforms.  
 It ensures **timely, accurate, and analytics-ready data** while leveraging the power of AWS services for storage, transformation, orchestration, and visualization.  
 
-The project is designed for **easy expansion** and can handle additional data sources, transformation logic, and analytics requirements with minimal configuration changes.
