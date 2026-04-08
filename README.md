@@ -15,7 +15,7 @@ The system leverages AWS tools such as **RDS, S3, Lambda, Glue, Redshift Serverl
 The main objectives of this project are:
 
 - Enable **efficient ingestion** of data from multiple sources, including MySQL databases and event streams.  
-- Implement **ETL/ELT processes** for cleaning, transforming, and aggregating data.  
+- Implement **ETL processes** for cleaning, transforming, and aggregating data.  
 - Support **incremental loading** for continuous updates without reprocessing all data.  
 - Store processed data in a **centralized data warehouse** (Redshift Serverless) for analytics.  
 - Provide **visual insights** using Amazon QuickSight.  
